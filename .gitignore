@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+*.key
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Saved machine learning models
+models/*.pkl
+models/*.joblib
+
+# Temporary files
+*.log
+.DS_Store
